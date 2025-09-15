@@ -1,0 +1,4 @@
+Bonjour
+test
+TP 10  Fichiers Java
+Nombre total de lignes copiées : 3
